@@ -1,8 +1,5 @@
 # Fed-CRC-Seg: Federated Conformal Risk Control via Risk-Curve Shrinkage
 
-Code for **"When Calibration Fails the Vulnerable Hospital: Federated Conformal Risk Control via Risk-Curve Shrinkage"**.
-
----
 
 ## Abstract
 
