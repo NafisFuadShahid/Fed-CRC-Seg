@@ -1,4 +1,4 @@
-# Fed-CRC-Seg: Federated Conformal Risk Control via Risk-Curve Shrinkage
+# When Average Calibration Fails: Site-Conditional Federated Conformal Risk Control
 
 
 ## Abstract
